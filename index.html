@@ -1,0 +1,380 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pharaohs Bistro</title>
+    <link rel="stylesheet" href="./style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css" integrity="sha512-Evv84Mr4kqVGRNSgIGL/F/aIDqQb7xQ2vcrdIwxfjThSH8CSR7PBEakCr51Ck+w+/U6swU2Im1vVX0SVk9ABhg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link href="./img/logo.png" type="image/x-icon" rel="icon" />
+</head>
+
+<body>
+    <header>
+        <div id="navbar">
+            <img src="./img/logo.png" alt="Pharaohs Bistro Logo">
+            <nav>
+                <ul>
+                    <li><a id="hom" href="#home">Home</a></li>
+                    <li><a id="abo" href="#about">About</a></li>
+                    <li><a id="men" href="#menu">Menu</a></li>
+                    <li><a id="gal" href="#gallery">Gallery</a></li>
+                    <li><a id="con" href="#contact">Contact</a></li>
+                    <h2 id="h2"></h2>
+                    <select id="language">
+                        <option value="en">English</option>
+                        <option value="ar">Arabic</option>
+                        <option value="fr">Français</option>
+                        <option value="es">Español</option>
+                    </select>
+                </ul>
+            </nav>
+        </div>
+        <div class="content">
+            <h1 id="titile">Welcome To <span class="primary-text"> Pharaohs Bistro </span> Restaurant </h1>
+            <p id="par">Here you can find most delicacies food in the world</p>
+            <a id="bok" href="#" class="btn btn-primary" href="javascript:void(0);" onclick="openBookingModal()">Book a Table</a>
+        </div>
+        <script src="lang.js" ></script>
+    </header>
+
+    <main>
+        <section id="about">
+            <div class="container">
+                <div class="title">
+                    <h2 id="tiab">The Pharaohs Bistro History</h2>
+                    <p id="paab">More Than 30+ Years of experaince</p>
+                </div>
+                <div class="about-content">
+                    <div>
+                        <p id="paaab">With over 30 years of culinary experience,
+                            The Pharaohs Bistro has become a cherished name in authentic Egyptian and Mediterranean cuisine.
+                            Founded on tradition and passion, our journey began with a simple mission: to bring the rich flavors of Egypt to every table.
+                            From our humble beginnings to becoming a local favorite, we've stayed true to our roots—serving dishes crafted with love, heritage,
+                            and the finest ingredients.
+                            </p>
+                            <a id="lea" href="#" class="btn btn-secondary">LEARN MORE</a>
+                        </div>
+                    <img src="./img/about_img.png" alt="Pizza">
+                </div>
+            </div>
+        </section>
+        <section id="offers">
+            <div class="container">
+                <div class="title">
+                    <h2 id="ops">Our Special Offers</h2>
+                    <p id="mtyo">More Than 30+ Years of experaince</p>
+                </div>
+                <div class="offers-items">
+                    <div>
+                        <img src="./img/offer1.png" alt="Quattro Beans">
+                        <div>
+                            <h3 id="qb">Quattro Beans</h3>
+                            <p id="qbb">A colorful mix of four beans—kidney, black, garbanzo, and green beans
+                            </p>
+                            <p><del>$55.00</del><span class="primary-text">$18.00</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="./img/offer2.png" alt="Vegiterian Pasta">
+                        <div>
+                            <h3 id="vp">Vegiterian Pasta</h3>
+                            <p id="vpp">Boil pasta in salted water according to the package instructions
+                            </p>
+                            <p><del>$40.00</del><span class="primary-text">$15.00</span></p>
+                        </div>
+                    </div>
+                    <div>
+                        <img src="./img/offer3.png" alt="Gluten-Free">
+                        <div>
+                            <h3 id="g">Gluten</h3>
+                            <p id="gg">Gluten is a type of protein found naturally in certain grains, especially
+                            </p>
+                            <p><del>$62.00</del><span class="primary-text">$34.00</span></p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+         </section>
+        <section id="menu">
+            <div class="container">
+                <div class="title">
+                    <h2 id="osm">Our Special Menu</h2>
+                    <p id="ota">Order Two And Get Third For Free</p>
+                </div>
+                <div class="menu-items">
+                    <div class="menu-items-left">
+                        <div class="menu-item">
+                            <img src="./img/food1.jpeg" alt="Boiling">
+                            <div>
+                                <h3>Boiling <span class="primary-text">$17.00</span></h3>
+                                <p>A vegetarian dish made of vegetables that were cooked and seasoned.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food6.jpeg" alt="Artichoke">
+                            <div>
+                                <h3>Artichoke <span class="primary-text">$24.00</span></h3>
+                                <p>It was used in many dishes as a main ingredient and in tree.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food3.jpeg" alt="BEANS">
+                            <div>
+                                <h3>BEANS <span class="primary-text">$12.00</span></h3>
+                                <p>Dried beans are cooked with water until tender, Garlic and oil can be added.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food4.jpeg" alt="salted dates">
+                            <div>
+                                <h3>salted dates <span class="primary-text">$19.00</span></h3>
+                                <p>Dates were preserved by salting them to keep them fresh for long periods.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food5.jpeg" alt="Pharaonic fattah">
+                            <div>
+                                <h3>Pharaonic fattah <span class="primary-text">$18.00</span></h3>
+                                <p>Made of stale bread covered in broth, to which meat or poultry was added.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food13.jpeg" alt="SALAD">
+                            <div>
+                                <h3>SALAD <span class="primary-text">$22.00</span></h3>
+                                <p>Cucumber and tomato salad was part of their daily meals.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="menu-items-right">
+                        <div class="menu-item">
+                            <img src="./img/food7.jpeg" alt="Soup">
+                            <div>
+                                <h3>Soup <span class="primary-text">$4O.00</span></h3>
+                                <p>They prepared soup from legumes or vegetables and is clear.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food8.jpeg" alt="KOSHARI">
+                            <div>
+                                <h3>KOSHARI <span class="primary-text">$14.00</span></h3>
+                                <p>Rice, lentils, pasta, tomato sauce, and fried onions. Hummus is sometimes added.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food9.jpeg" alt="Melana">
+                            <div>
+                                <h3>Melana <span class="primary-text">$6.00</span></h3>
+                                <p>It is cooked or added to bread, hot and fresh foods, cooked or mashed.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food10.jpeg" alt="CROOKED">
+                            <div>
+                                <h3>CROOKED <span class="primary-text">$14.00</span></h3>
+                                <p>Crumbled wheat bread flakes mixed with ghee, honey or dates.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food11.jpeg" alt="PIES">
+                            <div>
+                                <h3>PIES <span class="primary-text">$20.00</span></h3>
+                                <p>Wheat flour and water, baked on a griddle or in the oven.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="menu-item">
+                            <img src="./img/food12.jpeg" alt="PRICKLY PEAR">
+                            <div>
+                                <h3>PRICKLY PEAR <span class="primary-text">$30.00</span></h3>
+                                <p>From the cactus plant, its bark is prickly and inside it is a sweet-tasting pulp containing seeds.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button id="efm" class="btn">EXPLORE FULL MENU</button>
+            </div>
+          </section>
+          <section id="daytime">
+                <div class="container">
+                    <div class="daytime-items">
+                        <div class="daytime-item">
+                            <img src="./img/breckfastIcon.png" alt="Breakfast">
+                            <h3 id="bf">Breakfast</h3>
+                            <p>8:00 AM To 10:00 AM</p>
+                        </div>
+                        <div class="daytime-item">
+                            <img src="./img/lunchIcon.png" alt="Lunch">
+                            <h3 id="l">Lunch</h3>
+                            <p>4:00 PM To 7:00 PM</p>
+                        </div>
+                        <div class="daytime-item">
+                            <img src="./img/dinnerIcon.png" alt="Dinner">
+                            <h3 id="d">Dinner</h3>
+                            <p>9:00 PM To 1:00 AM</p>
+                        </div>
+                        <div class="daytime-item">
+                            <img src="./img/dessertIcon.png" alt="Desert">
+                            <h3 id="ds">Desert</h3>
+                            <p>All Day</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <section id="gallery">
+                <div class="container">
+                    <h2 id="opg">Our Pharaohs Gallery</h2>
+                    <div class="img-gallery">
+                        <img src="./img/gallery2.jpeg" alt="Gallery 1">
+                        <img src="./img/gallery2.jpeg" alt="Gallery 2">
+                        <img src="./img/gallery3.jpeg" alt="Gallery 3">
+                        <img src="./img/gallery4.jpeg" alt="Gallery 4">
+                        <img src="./img/gallery5.jpeg" alt="Gallery 5">
+                        <img src="./img/gallery6.jpeg" alt="Gallery 6">
+                    </div>
+                </div>
+              </section>
+             <section id="contact">
+                <div class="container">
+                    <div class="contact-content">
+                        <div class="contact-info">
+                            <div>
+                                <h3 id="ad">ADDRESS</h3>
+                                <p><i class="fa-solid fa-location-dot"></i> Mohamed Bk, lucxor, Egypt</p>
+                                <p><i class="fa-solid fa-phone"></i> Phone: 123456789</p>
+                                <p><i class="fa-regular fa-envelope"></i> Support@PharaohsBistro.com</p>
+                            </div>
+                            <div>
+                                <h3 id="wk">WORKING HOURS</h3>
+                                <p>8:00 AM To 11:00 PM On Weekdays</p>
+                                <p>11:00 AM To 1:00 AM On Weekends</p>
+                            </div>
+                            <div>
+                                <h3 id="fu">FOLLOW US</h3>
+                                <a href="https://www.facebook.com/share/19ho3uCkB8/" target="_blank"><i class="fa-brands fa-facebook"></i></a>
+                                <a href="#"><i class="fa-brands fa-twitter"></i></a>
+                                <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                            </div>
+                        </div>
+                        <form>
+                            <input type="text" name="Name" id="Name" placeholder="Full Name" required>
+                            <input type="email" name="Email" id="Email" placeholder="Email Address" required>
+                            <input type="text" name="Subject" id="Subject" placeholder="Subject" required>
+                            <input type="text" name="Subject" id="Subject" placeholder="Type food" required>
+                            <textarea name="Message" id="Message" cols="30" rows="5" placeholder="Message"></textarea>
+                            <button id="sm" type="submit" class="btn">SEND MESSAGE</button>
+                        </form>
+                    </div>
+                </div>
+               </section>
+              </main>
+     
+<section id="book-table" style="padding: 40px; background-color: #f9f9f9;">
+  <h2 id="on" style="text-align: center;">Order now</h2>
+  <form style="max-width: 600px; margin: auto; display: flex; flex-direction: column; gap: 10px;">
+    <label id="fn" for="name">Full Name:</label>
+    <input type="text" id="name" name="name" required placeholder="Enter your full name">
+
+    <label id="nfg" for="guests">Number of Guests:</label>
+    <input type="number" id="guests" name="guests" required min="1" max="30">
+
+    
+
+    <button type="submit" onclick="alert('Your table has been booked!')">Submit</button>
+  </form>
+</section>
+<footer id="footer">
+        <p>Copyright &copy; 2025 All Right Reserved | Made By <b><a href="" target="_blank">Youssef Emad/ nader amir</a></b></p>
+     </footer>
+
+<div id="bookingModal" style="display:none; position:fixed; z-index:1000; left:0; top:0; width:100%; height:100%; overflow:auto; background-color:rgba(0,0,0,0.5);">
+  <div style="background-color:#fff; margin:10% auto; padding:20px; border:1px solid #888; width:80%; max-width:500px; position:relative;">
+    <span onclick="document.getElementById('bookingModal').style.display='none'" 
+          style="position:absolute; top:10px; right:20px; color:#aaa; font-size:28px; font-weight:bold; cursor:pointer;">&times;</span>
+    <h2>Book a Table</h2>
+    <form action="https://formspree.io/f/xnnddzyo" method="POST">
+      <label for="name">Full Name:</label>
+      <input type="text" id="name" name="name" required placeholder="Enter your full name" style="width:100%; padding:8px; margin:5px 0;">
+
+      <label for="guests">Number of Guests:</label>
+      <input type="number" id="guests" name="guests" required min="1" max="20" style="width:100%; padding:8px; margin:5px 0;">
+
+      <label for="date">Date:</label>
+      <input type="date" id="date" name="date" required style="width:100%; padding:8px; margin:5px 0;">
+
+      <label for="time">Time:</label>
+      <input type="time" id="time" name="time" required style="width:100%; padding:8px; margin:5px 0;">
+
+      <button type="submit" style="margin-top:10px; padding:10px; width:100%;">Submit</button>
+    </form>
+  </div>
+</div>
+
+<script>
+  function openBookingModal() {
+    document.getElementById('bookingModal').style.display = 'block';
+  }
+</script>
+
+<!-- إعلان المتحف المصري الثابت -->
+<a href="https://egymonuments.gov.eg/" target="_blank" style="text-decoration: none; color: inherit;">
+    <div class="museum-banner-fixed" id="museumBanner">
+        <p>استكشف كنوز الحضارة المصرية القديمة في متحفنا!</p>
+        <img src="img/meusem.jpeg" alt="المتحف المصري">
+    </div>
+</a>
+
+<style>
+    .museum-banner-fixed {
+        background-color: rgba(200, 200, 200, 0.8);
+        padding: 5px 10px;
+        text-align: left;
+        font-size: 14px;
+        color: #8b4513;
+        position: fixed;
+        bottom: 10px;
+        left: 10px;
+        width: auto;
+        max-width: 200px;
+        z-index: 1000;
+        opacity: 1;
+        transition: opacity 1s ease-in-out;
+        border-radius: 5px;
+        box-shadow: 2px 2px 5px rgba(0, 0, 0, 0.2);
+        cursor: pointer;
+    }
+
+    .museum-banner-fixed img {
+        max-width: 180px;
+        vertical-align: middle;
+        margin-right: 5px;
+    }
+</style>
+
+<script>
+    function toggleMuseumBannerVisibility() {
+        var banner = document.getElementById('museumBanner');
+        banner.style.opacity = banner.style.opacity === '0' ? '1' : '0';
+    }
+
+    setInterval(toggleMuseumBannerVisibility, 2.5 * 60 * 1000);
+</script>
+<!-- نهاية إعلان المتحف -->
+
+</body>
+
+</html>
+
